@@ -14,3 +14,7 @@ The main differentiators of DiiCT from other dictionaries are:
 * users can store/save/mark words in their profiles
 * users can search words across different languages using wildcards (useful e.g. for crosswords solving)
 * ...
+
+# Stack
+
+The current technology stack is PHP and MySQL. It shouldn't necessarily stay this way. If there are good reasons (which ones?) a NoSQL database can be used on the backend.
