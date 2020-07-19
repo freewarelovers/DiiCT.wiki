@@ -2,11 +2,11 @@ Welcome to the DiiCT wiki!
 
 DiiCT is an open multilingual dictionary.
 
-* Objective
+# Objective
 
 The goal is to build an open dictionary across many languages (English, French, German...).
 
-* Differentiators
+# Differentiators
 
 The main differentiators of DiiCT from other dictionaries are:
 
